@@ -2,7 +2,7 @@
 document.addEventListener("DOMContentLoaded", function(){
 
     //create our own AdafruitIO object
-    const IO = new AdafruitIO("zosia_do", "aio_mBhl506JCHVtHDILCSatZ8v4Tpi5");
+    const IO = new AdafruitIO(username, key);
 
     //the code we want to run when the html page is loaded
     const buttonColor = document.getElementById("button-color");
