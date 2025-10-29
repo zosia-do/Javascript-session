@@ -20,7 +20,6 @@ document.addEventListener("DOMContentLoaded", function(){
 
     });
 
-
     //button to set an updated temperature
     const buttonTemp = document.getElementById('button-temperature');
 
